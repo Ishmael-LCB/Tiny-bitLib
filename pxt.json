@@ -8,13 +8,16 @@
         "neopixel": "github:YahboomTechnology/pxt-neopixel",
         "microphone": "*"
     },
-    "files": [
-        "README.md",
-        "main.ts",
-        "_locales/zh-cn/Tinybit-strings.json",
-        "_locales/zh-tw/Tinybit-strings.json",
-        "_locales/fr/Tinybit-strings.json"
-    ],
+    
+"files": [
+    "README.md",
+    "main.ts",
+    "_locales/zh-cn/Tinybit-strings.json",
+    "_locales/zh-tw/Tinybit-strings.json",
+    "_locales/fr/Tinybit-strings.json",
+    "_locales/ja/Tinybit-strings.json"
+],
+
     "testFiles": [
         "test.ts"
     ],
